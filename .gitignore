@@ -1,0 +1,6 @@
+/.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+**/target/
+**/bin/
+.DS_Store
