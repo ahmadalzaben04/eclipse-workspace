@@ -30,10 +30,10 @@ public class Homework {
 		driver.findElement(By.id("radio_program_medicaid")).click();
 		//driver.findElement(By.id("radio_program_none")).click();
 		
-		driver.findElement(By.id("txt_visit_date")).click();
-		//driver.findElement(By.className("day")).sendKeys("23");
+		//driver.findElement(By.id("txt_visit_date")).click();
+		driver.findElement(By.id("txt_visit_date")).sendKeys("18/11/2026");
 		
-		driver.findElement(By.id("txt_comment")).click();
+		//driver.findElement(By.id("txt_comment")).click();
 		driver.findElement(By.id("txt_comment")).sendKeys("Ahmad");
 		driver.findElement(By.id("btn-book-appointment")).click();
 		

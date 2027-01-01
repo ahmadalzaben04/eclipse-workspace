@@ -1,6 +1,12 @@
 /.metadata/
 .recommenders/
 RemoteSystemsTempFiles/
+
 **/target/
 **/bin/
+**/allure-results/
+**/allure-report/
+**/test-output/
+**/surefire-reports/
+
 .DS_Store
